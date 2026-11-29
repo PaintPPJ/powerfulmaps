@@ -125,7 +125,35 @@ export const provinceThailandMaps = [
     url: "https://www.geoguessr.com/maps/68e6a8e202371bc800cd3b53"
   },
 
+  {
+    name: "นครสวรรค์ (AI Gen) - Nakhon Sawan",
+    locations: 41111,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/690a90aeda1ae38460056d62"
+  },
 
+  {
+    name: "IntersectionGuessr - นครสวรรค์ - Nakhon Sawan",
+    locations: 5689,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/697b173c8528f44ba384baaa"
+  },
+
+  {
+    name: "Pilot'X Guessr - Thailand - Nakhon Sawan Province",
+    locations: 7633,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/68e6ab4902371bc800cd4608"
+  },
 
 
 
