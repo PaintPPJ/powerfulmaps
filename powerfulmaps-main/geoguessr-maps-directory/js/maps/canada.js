@@ -296,8 +296,18 @@ export const canadaMaps = [
     category: "Island name",
     section: "Island",
     continent: "North America",
-  country: "Canada",
+    country: "Canada",
     url: "https://www.geoguessr.com/maps/69fbbec4fa7b5c650cfedbf7"
+  },
+
+  {
+    name: "Northwest Territories Gen 4",
+    locations: 15014 ,
+    category: "Island name",
+    section: "Island",
+    continent: "North America",
+    country: "Canada",
+    url: "https://www.geoguessr.com/maps/6b0da600ec29031fa6324057"
   },
 
 
