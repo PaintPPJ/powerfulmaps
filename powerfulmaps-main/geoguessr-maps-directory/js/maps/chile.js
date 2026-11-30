@@ -124,5 +124,47 @@ export const chileMaps = [
     url: "https://www.geoguessr.com/maps/69f23afec473e4953cd0e36e"
   },
 
+  {
+    name: "An Extensive Maule (Generated)",
+    locations: 55308    ,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "South America",
+    country: "Chile",
+    url: "https://www.geoguessr.com/maps/69f23c50423d3182b78c5260"
+  },
+
+  {
+    name: "An Extensive Ñuble (Generated)",
+    locations: 36412     ,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "South America",
+    country: "Chile",
+    url: "https://www.geoguessr.com/maps/69f23dbf3b2f440198fa39cb"
+  },
+
+
+  {
+    name: "An Extensive Ñuble (Generated)",
+    locations: 36412     ,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "South America",
+    country: "Chile",
+    url: "https://www.geoguessr.com/maps/69f23dbf3b2f440198fa39cb"
+  },
+
+  {
+    name: "An Extensive Los Lagos (Generated)",
+    locations: 50762     ,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "South America",
+    country: "Chile",
+    url: "https://www.geoguessr.com/maps/69fb9065aa6657b8627e6e41"
+  },
+
+
 
 ];
