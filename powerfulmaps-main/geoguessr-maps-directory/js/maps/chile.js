@@ -144,17 +144,6 @@ export const chileMaps = [
     url: "https://www.geoguessr.com/maps/69f23dbf3b2f440198fa39cb"
   },
 
-
-  {
-    name: "An Extensive Ñuble (Generated)",
-    locations: 36412     ,
-    category: "Subdivision lv.1",
-    section: "Region",
-    continent: "South America",
-    country: "Chile",
-    url: "https://www.geoguessr.com/maps/69f23dbf3b2f440198fa39cb"
-  },
-
   {
     name: "An Extensive Los Lagos (Generated)",
     locations: 50762     ,
@@ -175,7 +164,7 @@ export const chileMaps = [
     url: "https://www.geoguessr.com/maps/69fb8f92b308a2ccca36d743"
   },
 
-  
+
 
 
 
