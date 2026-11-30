@@ -165,6 +165,18 @@ export const chileMaps = [
     url: "https://www.geoguessr.com/maps/69fb9065aa6657b8627e6e41"
   },
 
+  {
+    name: "An Extensive Bio Bío (Generated)",
+    locations: 61321,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "South America",
+    country: "Chile",
+    url: "https://www.geoguessr.com/maps/69fb8f92b308a2ccca36d743"
+  },
+
+  
+
 
 
 ];
