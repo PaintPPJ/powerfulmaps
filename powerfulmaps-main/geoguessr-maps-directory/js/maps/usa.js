@@ -121,6 +121,16 @@ export const usaMaps = [
   },
 
   {
+  name: "209 California area code zone (USA)",
+  locations: 97380,
+  category: "Area code zone",
+  section: "",
+  continent: "North America",
+  country: "United States of America",
+  url: "https://www.geoguessr.com/maps/6b0ea696e15d18b0cd079591"
+  },
+
+  {
   name: "Alaska Gen 4",
   locations: 29002,
   category: "Subdivision lv.1",
