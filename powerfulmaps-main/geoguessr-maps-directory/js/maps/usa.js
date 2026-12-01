@@ -17,66 +17,86 @@ export const usaMaps = [
   },
 
   {
-  name: "251 Alabama area code zone (USA)",
-  locations: 75657,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/69f39df93d3c547e376f9db0"
+    name: "251 Alabama area code zone (USA)",
+    locations: 75657,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69f39df93d3c547e376f9db0"
   },
 
   {
-  name: "659/205 Alabama area code zone (USA))",
-  locations: 98123,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/6acf3a6c11485869f8c990fd"
+    name: "659/205 Alabama area code zone (USA))",
+    locations: 98123,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6acf3a6c11485869f8c990fd"
   },
 
   {
-  name: "843 South Carolina area code zone (USA)",
-  locations: 94133,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/69e76ba1da312b520d9f5e6a"
+    name: "843 South Carolina area code zone (USA)",
+    locations: 94133,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69e76ba1da312b520d9f5e6a"
   },
   
   {
-  name: "757 southeastern Virginia area code zone (USA)",
-  locations: 91680,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/6b06f639c11a42ce41390142"
+    name: "757 southeastern Virginia area code zone (USA)",
+    locations: 91680,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6b06f639c11a42ce41390142"
   },
 
   {
-  name: "305/786 Miami-Dade County area code zone (USA)",
-  locations: 55905,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/6972504ca86b070d71f56e95"
+    name: "305/786 Miami-Dade County area code zone (USA)",
+    locations: 55905,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6972504ca86b070d71f56e95"
   },
 
 
 
 
   {
-  name: "318 - Lousiana area code zone (USA)",
-  locations: 75338,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/69f3974e3d3c547e376f7d4d"
+    name: "318 - Lousiana area code zone (USA)",
+    locations: 75338,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69f3974e3d3c547e376f7d4d"
+  },
+
+  {
+    name: "979 Texas area code zone (USA)",
+    locations: 92801,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/694ed2a3ab63913ac0494e89"
+  },
+
+  {
+    name: "361 Texas area code zone (USA)",
+    locations: 80220,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/694eca4d206d2a5c5f8509ea"
   },
 
   {
