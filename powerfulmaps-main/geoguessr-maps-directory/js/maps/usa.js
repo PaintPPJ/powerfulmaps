@@ -121,6 +121,16 @@ export const usaMaps = [
   },
 
   {
+  name: "925 - California area code zone (USA)",
+  locations: 30840,
+  category: "Area code zone",
+  section: "",
+  continent: "North America",
+  country: "United States of America",
+  url: "https://www.geoguessr.com/maps/69504bab5b3e4605afb03904"
+  },
+
+  {
   name: "209 California area code zone (USA)",
   locations: 97380,
   category: "Area code zone",
