@@ -211,6 +211,38 @@ export const provinceThailandMaps = [
     url: "https://www.geoguessr.com/maps/698a2de08e74a1fb1e72d24e"
   },
 
+
+  {
+    name: "พิษณุโลก / Phitsanulok (AI Gen)",
+    locations: 30737,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/691e335dda0a1b5eaa7242d3"
+  },
+
+  {
+    name: "IntersectionGuessr - พิษณุโลก / Phitsanulok",
+    locations: 27856,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/6994a947a22dc6b7d4b9fb8c"
+  },
+
+  {
+    name: "Pilot'X Guessr - Thailand - พิษณุโลก / Phitsanulok Province",
+    locations: 7640,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/68e6acd9de14295ce6179f48"
+  },
+
+
   {
     name: "Pilot'X Guessr - Thailand - Kanchanaburi Province",
     locations: 8306,
