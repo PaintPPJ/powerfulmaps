@@ -28,6 +28,8 @@ import { northmacedoniaMaps } from "./maps/north macedonia.js";
 import { namibiaMaps } from "./maps/namibia.js";
 import { newzealandMaps } from "./maps/new zealand.js";
 import { russiaMaps } from "./maps/russia.js";
+
+import { rwandaMaps } from "./maps/rwanda.js";
 import { serbiaMaps } from "./maps/serbia.js";
 import { spainMaps } from "./maps/spain.js"
 import { southafricaMaps } from "./maps/south africa.js";
@@ -81,6 +83,8 @@ export const maps = [
   ...namibiaMaps,
   ...newzealandMaps,
   ...philippinesMaps,
+
+  ...rwandaMaps,
   ...russiaMaps,
   ...turkeyMaps,
   ...serbiaMaps,
