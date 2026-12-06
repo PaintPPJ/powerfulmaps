@@ -35,7 +35,7 @@ import { usaMaps } from "./maps/usa.js";
 import { unitedkingdomMaps } from "./maps/united kingdom.js";
 import { special_person } from "./maps/special_person.js";
 import { groupMaps } from "./maps/group.js";
-import { rwandaMaps } from "./maps/rwanda.js";
+
 
 
 
