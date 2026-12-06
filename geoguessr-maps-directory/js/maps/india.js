@@ -25,7 +25,7 @@ export const indiaMaps = [
   },
   {
     name: "AI Gen India Gen 4",
-    locations: 80417,
+    locations: 113639,
     category: "Country",
     continent: "Asia",
     country: "India",
