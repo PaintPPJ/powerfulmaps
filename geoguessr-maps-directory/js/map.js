@@ -11,20 +11,31 @@ import { ghanaMaps } from "./maps/ghana.js";
 import { indonesiaMaps } from "./maps/indonesia.js";
 import { indiaMaps } from "./maps/india.js";
 import { australiaMaps } from "./maps/australia.js";
+
+import { kenyaMaps } from "./maps/kenya.js";
+
 import { namibiaMaps } from "./maps/namibia.js";
 import { newzealandMaps } from "./maps/new zealand.js";
+
+import { rwandaMaps } from "./maps/rwanda.js";
 import { russiaMaps } from "./maps/russia.js";
 import { serbiaMaps } from "./maps/serbia.js";
 import { southafricaMaps } from "./maps/south africa.js";
 import { turkeyMaps } from "./maps/turkey.js";
 import { panamaMaps } from "./maps/panama.js";
 import { philippinesMaps } from "./maps/philippines.js";
+
+
 import { paraguayMaps } from "./maps/paraguay.js";
+
+import { portugalMaps } from "./maps/portugal.js";
+
 import { mexicoMaps } from "./maps/mexico.js";
 import { usaMaps } from "./maps/usa.js";
 import { unitedkingdomMaps } from "./maps/united kingdom.js";
 import { special_person } from "./maps/special_person.js";
 import { groupMaps } from "./maps/group.js";
+import { rwandaMaps } from "./maps/rwanda.js";
 
 
 
@@ -43,9 +54,13 @@ export const maps = [
   ...ghanaMaps,
   ...australiaMaps,
   ...panamaMaps,
+
+  ...kenyaMaps,
   ...namibiaMaps,
   ...newzealandMaps,
   ...philippinesMaps,
+  ...portugalMaps,
+  ...rwandaMaps,
   ...russiaMaps,
   ...turkeyMaps,
   ...serbiaMaps,
