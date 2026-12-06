@@ -1,52 +1,5 @@
 export const philippinesMaps = [
    {
-    name: "A Moving Philippines",
-    locations: 10059,
-    category: "Country",
-    continent: "Asia",
-    country: "Philippines",
-    url: "https://www.geoguessr.com/maps/680f5c0e007fced17f2c13b6"
-  },
-
-  {
-    name: "IntersectionGuessr - Philippines",
-    locations: 87971,
-    category: "Country",
-    continent: "Asia",
-    country: "Philippines",
-    url: "https://www.geoguessr.com/maps/6294b40dc86f8566bfd84b7c"
-  },
-
-  {
-    name: "Coupe de la Ligue - Philippines",
-    locations: 88231,
-    category: "Country",
-    continent: "Asia",
-    country: "Philippines",
-    url: "https://www.geoguessr.com/maps/66163980962c0880ae036768"
-  },
-
-  {
-    name: "Ai Generated Philippines",
-    locations: 115966,
-    category: "Country",
-    continent: "Asia",
-    country: "Philippines",
-    url: "https://www.geoguessr.com/maps/633212badd3606b32cf7f7d2"
-  },
-
-  {
-    name: "AI Gen - Philippines",
-    locations: 23661,
-    category: "Country",
-    continent: "Asia",
-    country: "Philippines",
-    url: "https://www.geoguessr.com/maps/63e18f71ac55daeb319108a5"
-  },
-
-
-
-   {
     name: "Manananggal",
     locations: 79234,
     category: "Country",
@@ -90,13 +43,13 @@ export const philippinesMaps = [
 
 
   {
-    name: "( Philippines ) AI gen - Mindanao",
-    locations: 48888,
+    name: "An Extensive Panay Island",
+    locations: 85096,
     category: "Island name",
     section: "Island",
     continent: "Asia",
     country: "Philippines",
-    url: "https://www.geoguessr.com/maps/69138bf0e932f6452fb2237e"
+    url: "https://www.geoguessr.com/maps/6a89a779c44b9b2bfa83645e"
   },
 
   {
@@ -109,6 +62,7 @@ export const philippinesMaps = [
     url: "https://www.geoguessr.com/maps/6adf8db8f3088dda7c2cfb89"
   },
 
+  
   {
     name: "An Extensive Negros Island",
     locations: 70730,
@@ -120,23 +74,13 @@ export const philippinesMaps = [
   },
 
   {
-    name: "An Extensive Panay Island",
-    locations: 85096,
+    name: "An Extensive Bohol Island",
+    locations: 43737,
     category: "Island name",
     section: "Island",
     continent: "Asia",
     country: "Philippines",
-    url: "https://www.geoguessr.com/maps/6a89a779c44b9b2bfa83645e"
-  },
-
-  {
-    name: "An Extensive Palawan island",
-    locations: 31894,
-    category: "Island name",
-    section: "Island",
-    continent: "Asia",
-    country: "Philippines",
-    url: "https://www.geoguessr.com/maps/6aff006b560bfbee3ecfaf35"
+    url: "https://www.geoguessr.com/maps/6a89855fec46c5f4f9bb5bf0"
   },
 
   {
@@ -150,25 +94,20 @@ export const philippinesMaps = [
   },
 
   {
-    name: "Samar Island + Leyte",
-    locations: 11676,
+    name: "( Philippines ) AI gen - Mindanao",
+    locations: 48888,
     category: "Island name",
     section: "Island",
     continent: "Asia",
     country: "Philippines",
-    url: "https://www.geoguessr.com/maps/68403e005c3ef186f3c93a8c"
+    url: "https://www.geoguessr.com/maps/69138bf0e932f6452fb2237e"
   },
 
 
 
-
-
-
-
-
-
-
   
+
+
 
 
 ];

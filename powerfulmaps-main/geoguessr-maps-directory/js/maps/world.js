@@ -69,24 +69,6 @@ export const worldMaps = [
   },
 
   {
-    name: "A Fair Competitive World",
-    locations: 108884,
-    category: "World",
-    continent: "",
-    country: "",
-    url: "https://www.geoguessr.com/maps/69d82b1fec46520188ffd695"
-  },
-
-  {
-    name: "A Random Mixed World",
-    locations: 107325,
-    category: "World",
-    continent: "",
-    country: "",
-    url: "https://www.geoguessr.com/maps/6ac6756e542f5a103364a93d"
-  },
-
-  {
     name: "Urbanguessr",
     locations: 19120,
     category: "World",
@@ -179,15 +161,6 @@ export const worldMaps = [
   },
 
   {
-    name: "BorderGuessr",
-    locations: 6083,
-    category: "World",
-    continent: "",
-    country: "",
-    url: "https://www.geoguessr.com/maps/6ad02aedc0493f4c5e045603"
-  },
-
-  {
     name: "A Curated Planet",
     locations: 32000,
     category: "World",
@@ -276,15 +249,6 @@ export const worldMaps = [
     continent: "",
     country: "",
     url: "https://www.geoguessr.com/maps/6a1720677a4206a328e0124b"
-  },
-
-  {
-    name: "A Gari World",
-    locations: 3604,
-    category: "World",
-    continent: "",
-    country: "",
-    url: "https://www.geoguessr.com/maps/67db88e0ef7552043dbcb9a2"
   },
   {
     name: "Geoguessr Friday",
@@ -382,16 +346,6 @@ export const worldMaps = [
     continent: "",
     country: "",
     url: "https://www.geoguessr.com/maps/62bd39080958bff9fbeff70e"
-  },
-
-
-  {
-    name: "A Sunset/Sunrise World [WIP]",
-    locations: 68563,
-    category: "World",
-    continent: "",
-    country: "",
-    url: "https://www.geoguessr.com/maps/684a1742ea2e9f1cc57b86d3"
   },
 
   {
@@ -573,12 +527,10 @@ export const worldMaps = [
     country: "",
     url: "https://www.geoguessr.com/maps/6650bf3f10696353ac358f9b"
   },
-
-
   
   {
     name: "Gen 3 World",
-    locations: 91410,
+    locations: 78348,
     category: "World",
     continent: "",
     country: "",

@@ -125,8 +125,99 @@ export const thailandMaps = [
     url: "https://www.geoguessr.com/maps/678602775d591c5382cd2b54"
   },
 
+  {
+    name: "A Pinpointable Bangkok",
+    locations: 1885,
+    category: "Subdivision lv.1",
+    continent: "Asia",
+    section: "Capital",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/65f20026b44b2937c6d61ed6"
+  },
 
-
+  {
+    name: "IntersectionGuessr - กรุงเทพมหานคร (Bangkok)",
+    locations: 17997,
+    category: "Subdivision lv.1",
+    continent: "Asia",
+    section: "Capital",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/69a2e15fb46a17b02d56ae7a"
+  },
   
+
+  {
+    name: "นครสวรรค์ (AI Gen) - Nakhon Sawan",
+    locations: 41111,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/690a90aeda1ae38460056d62"
+  },
+
+  {
+    name: "IntersectionGuessr - นครสวรรค์ - Nakhon Sawan",
+    locations: 5689,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/697b173c8528f44ba384baaa"
+  },
+
+  {
+    name: "Pilot'X Guessr - Thailand - Nakhon Sawan Province",
+    locations: 7633,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/68e6ab4902371bc800cd4608"
+  },
+
+  {
+    name: "กำแพงเพชร (AI Gen) - Kamphaeng Phet",
+    locations: 19000,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/690736202019c6dbc2c3054b"
+  },
+
+  {
+    name: "IntersectionGuessr - กำแพงเพชร - Kamphaeng Phet",
+    locations: 13866,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/698a2de08e74a1fb1e72d24e"
+  },
+
+  {
+    name: "ปราจีนบุรี (AI Gen)",
+    locations: 20060,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/6903dfe7440cec24d457d3af"
+  },
+
+  {
+    name: "IntersectionGuessr - ปราจีนบุรี - Prachinburi",
+    locations: 11255,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Thailand",
+    url: "https://www.geoguessr.com/maps/697b10ffc500fcc2e3fbba64"
+  },
+
+
+
+
   
 ];

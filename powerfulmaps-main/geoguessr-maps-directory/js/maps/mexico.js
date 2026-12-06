@@ -1,22 +1,4 @@
 export const mexicoMaps = [
-    {
-        name: "IntersectionGuessr - Mexico",
-        locations: 100771,
-        category: "Country",
-        continent: "North America",
-        country: "Mexico",
-        url: "https://www.geoguessr.com/maps/60b688467398830001d3a7bb"
-    },
-
-    {
-        name: "Coupe de la Ligue - Mexico",
-        locations: 97802,
-        category: "Country",
-        continent: "North America",
-        country: "Mexico",
-        url: "https://www.geoguessr.com/maps/66153c82b63d5c03c1edb560"
-    },
-
 
     {
         name: "AI gen - Mexico",
@@ -29,11 +11,20 @@ export const mexicoMaps = [
 
     {
         name: "An Arbitrary Rural Mexico (AARMX)",
-        locations: 102682,
+        locations: 98461,
         category: "Country",
         continent: "North America",
         country: "Mexico",
         url: "https://www.geoguessr.com/maps/644fc5b6ef64f0dbc532c478"
+    },
+
+    {
+        name: "An Arbitrary Mexico (Archived)",
+        locations: 124186,
+        category: "Country",
+        continent: "North America",
+        country: "Mexico",
+        url: "https://www.geoguessr.com/maps/65d97ed84c7143b93649deb2"
     },
 
     {
@@ -111,77 +102,24 @@ export const mexicoMaps = [
     },
 
     {
-        name: "An Extensive Jalisco",
-        locations: 46612,
+        name: "AI Gen - Guerrero (Mexico)",
+        locations: 54962,
         category: "Subdivision lv.1",
         section: "State",
         continent: "North America",
         country: "Mexico",
-        url: "https://www.geoguessr.com/maps/68d96dbe9c38c66edccba0b6"
+        url: "https://www.geoguessr.com/maps/683ea7ebd7782fb1af1f813b"
     },
 
     {
-        name: "An Extensive Michoacan de Ocampo",
-        locations: 28894,
+        name: "AI Gen - Chiapas (Mexico)",
+        locations: 96432,
         category: "Subdivision lv.1",
         section: "State",
         continent: "North America",
         country: "Mexico",
-        url: "https://www.geoguessr.com/maps/68d96e0b942f1d48e003b6c9"
+        url: "https://www.geoguessr.com/maps/68a9d594066c0a9a0d59f8aa"
     },
-
-    {
-        name: "An Extensive Morelos",
-        locations: 8890,
-        category: "Subdivision lv.1",
-        section: "State",
-        continent: "North America",
-        country: "Mexico",
-        url: "https://www.geoguessr.com/maps/68d96e15d93bdcc5f19dea21"
-    },
-
-    {
-        name: "An Extensive Nayarit",
-        locations: 8897,
-        category: "Subdivision lv.1",
-        section: "State",
-        continent: "North America",
-        country: "Mexico",
-        url: "https://www.geoguessr.com/maps/68d96e1dd93bdcc5f19dea38"
-    },
-
-    {
-        name: "An Extensive Oaxaca",
-        locations: 41558,
-        category: "Subdivision lv.1",
-        section: "State",
-        continent: "North America",
-        country: "Mexico",
-        url: "https://www.geoguessr.com/maps/68d96e57d421b53699c70a23"
-    },
-
-    {
-        name: "An Extensive Campeche",
-        locations: 9151,
-        category: "Subdivision lv.1",
-        section: "State",
-        continent: "North America",
-        country: "Mexico",
-        url: "https://www.geoguessr.com/maps/68d96ce1ec1174c8f5310087"
-    },
-
-    {
-        name: "AI Gen - Campeche (Mexico)",
-        locations: 43255,
-        category: "Subdivision lv.1",
-        section: "State",
-        continent: "North America",
-        country: "Mexico",
-        url: "https://www.geoguessr.com/maps/685aa2ad8c4f3fa349e0f82f"
-    },
-
-
-
 
 
 ];

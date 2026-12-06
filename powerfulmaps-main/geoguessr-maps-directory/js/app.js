@@ -15,30 +15,59 @@ const totalPlays = document.getElementById("totalPlays");
 
 const INITIAL_MAP_LIMIT = 50;
 
-// Table sorting
-let currentSort = {
-  key: "locations",
-  direction: "desc"
-};
 
 function populateFilterOptions() {
+  // เก็บค่าที่เลือกไว้ก่อนสร้าง options ใหม่
+  const previousCategory = categoryFilter.value;
+  const previousContinent = continentFilter.value;
+  const previousSection = sectionFilter?.value;
+
   const continents = [...new Set(
     maps
       .map(map => map.continent)
       .filter(value => value && value !== "-")
   )].sort();
 
-  const categories = [...new Set(
-    maps
-      .map(map => map.category?.trim())
-      .filter(value => value && value !== "-")
-  )].sort((a, b) => a.localeCompare(b));
+  
+  const categoryOrder = [
+    "World",
+    "Country",
+    "Continent",
+    "Group of countries",
+    "Two countries",
+    "Subdivision lv.1",
+    "Area code zone",
+    "High-Volume Map Creator"
+  ];
 
-  categoryFilter.replaceChildren(new Option("Any", "Any"));
+    const availableCategories = new Set(
+      maps
+        .map(map => map.category?.trim())
+        .filter(value => value && value !== "-")
+    );
 
-  categories.forEach(category => {
-    categoryFilter.add(new Option(category, category));
-  });
+    const categories = [
+      ...categoryOrder.filter(category =>
+        availableCategories.has(category)
+      ),
+      ...[...availableCategories]
+        .filter(category => !categoryOrder.includes(category))
+        .sort((a, b) => a.localeCompare(b))
+    ];
+
+    categoryFilter.replaceChildren(new Option("Any", "Any"));
+
+    categories.forEach(category => {
+      categoryFilter.add(new Option(category, category));
+    });
+
+
+
+
+  // คืนค่า Category ที่เลือกไว้ หากยังมีอยู่
+  categoryFilter.value = categories.includes(previousCategory)
+    ? previousCategory
+    : "Any";
 
   const sections = [...new Set(
     maps
@@ -53,16 +82,25 @@ function populateFilterOptions() {
     continentFilter.add(new Option(continent, continent));
   });
 
+  continentFilter.value = continents.includes(previousContinent)
+    ? previousContinent
+    : "Any";
+
   if (sectionFilter) {
     sectionFilter.replaceChildren(new Option("Any", "Any"));
 
     sections.forEach(section => {
       sectionFilter.add(new Option(section, section));
     });
+
+    sectionFilter.value = sections.includes(previousSection)
+      ? previousSection
+      : "Any";
   }
 
   updateDependentFilters();
 }
+
 
 function updateDependentFilters() {
   const min = Number(minLocations.value) || 0;
@@ -222,54 +260,6 @@ function renderMaps(data) {
   }
 }
 
-
-function sortMaps(data) {
-  const getPriority = (map) => {
-    const category = (map.category || "").trim();
-
-    if (category === "High-Volume Map Creator") return 0;
-    if (category === "World") return 1;
-
-    return 2;
-  };
-
-  return data.sort((a, b) => {
-    // Priority: High-Volume > World > Others
-    const priorityDiff = getPriority(a) - getPriority(b);
-
-    if (priorityDiff !== 0) {
-      return priorityDiff;
-    }
-
-    // Sort ตาม Column ที่เลือก
-    const key = currentSort.key;
-
-    let valueA = a[key];
-    let valueB = b[key];
-
-    let result;
-
-    if (key === "locations") {
-      valueA = Number(valueA) || 0;
-      valueB = Number(valueB) || 0;
-
-      result = valueA - valueB;
-    } else {
-      valueA = String(valueA ?? "").trim().toLowerCase();
-      valueB = String(valueB ?? "").trim().toLowerCase();
-
-      result = valueA.localeCompare(valueB);
-    }
-
-    return currentSort.direction === "asc"
-      ? result
-      : -result;
-  });
-}
-
-
-
-
 // กรอง Maps ตาม Search และ Filters
 function filterMaps() {
   const keyword = searchInput.value.trim().toLowerCase();
@@ -301,8 +291,7 @@ function filterMaps() {
       (Number(map.locations) || 0) >= min;
 
     const matchesCategory =
-      category === "Any" ||
-      map.category?.trim() === category;
+      category === "Any" || map.category === category;
 
     const matchesSection =
       section === "Any" || map.section?.trim() === section;
@@ -323,10 +312,63 @@ function filterMaps() {
     );
   });
 
-// Priority Sort + Column Sort
-sortMaps(filteredMaps);
+   // เรียง Category: World ขึ้นก่อน Country
+  
+const categoryOrder = [
+  "World",
+  "Country",
+  "Continent",
+  "Group of countries",
+  "Two countries",
+  "Subdivision lv.1",
+  "Area code zone",
+  "High-Volume Map Creator"
+];
 
-renderMaps(filteredMaps);
+const availableCategories = new Set(
+  maps
+    .map(map => map.category?.trim())
+    .filter(Boolean)
+);
+
+const categories = [
+  ...categoryOrder.filter(category => availableCategories.has(category)),
+  ...[...availableCategories]
+    .filter(category => !categoryOrder.includes(category))
+    .sort((a, b) => a.localeCompare(b))
+];
+
+
+
+  // เรียงลำดับ:
+  // 1. High-Volume Map Creator
+  // 2. World
+  // 3. Category อื่น ๆ
+  filteredMaps.sort((a, b) => {
+    const isHighVolumeA =
+      a.category === "High-Volume Map Creator";
+    const isHighVolumeB =
+      b.category === "High-Volume Map Creator";
+
+    // High-Volume Map Creator ขึ้นก่อนเสมอ
+    if (isHighVolumeA && !isHighVolumeB) return -1;
+    if (!isHighVolumeA && isHighVolumeB) return 1;
+
+    const categoryA = (a.category || "").trim().toLowerCase();
+    const categoryB = (b.category || "").trim().toLowerCase();
+
+    // World ขึ้นก่อน Category อื่น
+    if (categoryA === "world" && categoryB !== "world") return -1;
+    if (categoryA !== "world" && categoryB === "world") return 1;
+
+    return 0;
+  });
+
+  console.log("[ก่อน renderMaps]", categoryFilter.value);
+
+  renderMaps(filteredMaps);
+
+  console.log("[หลัง renderMaps]", categoryFilter.value);
 }
 
 searchInput.addEventListener("input", filterMaps);
@@ -334,9 +376,14 @@ minLocations.addEventListener("change", filterMaps);
 
 sectionFilter?.addEventListener("change", filterMaps);
 
-categoryFilter.addEventListener("change", () => {
+categoryFilter?.addEventListener("change", () => {
+  console.log("[1] ตอนเลือก:", categoryFilter.value);
+
   updateDependentFilters();
+  console.log("[2] หลัง updateDependentFilters:", categoryFilter.value);
+
   filterMaps();
+  console.log("[3] หลัง filterMaps:", categoryFilter.value);
 });
 
 continentFilter.addEventListener("change", () => {
@@ -345,40 +392,6 @@ continentFilter.addEventListener("change", () => {
 });
 
 countryFilter.addEventListener("change", filterMaps);
-
-
-const sortableHeaders = document.querySelectorAll(
-  "thead th[data-sort]"
-);
-
-sortableHeaders.forEach(header => {
-  header.style.cursor = "pointer";
-
-  header.addEventListener("click", () => {
-    const key = header.dataset.sort;
-
-    if (currentSort.key === key) {
-      currentSort.direction =
-        currentSort.direction === "asc" ? "desc" : "asc";
-    } else {
-      currentSort.key = key;
-      currentSort.direction = "asc";
-    }
-
-    sortableHeaders.forEach(th => {
-      th.classList.remove("sort-asc", "sort-desc");
-    });
-
-    header.classList.add(
-      currentSort.direction === "asc"
-        ? "sort-asc"
-        : "sort-desc"
-    );
-
-    filterMaps();
-  });
-});
-
 
 if (Array.isArray(maps)) {
   populateFilterOptions();

@@ -11,7 +11,7 @@ export const groupMaps = [
 
   {
     name: "A Balanced PT/ES/IT/GR/TR/CY",
-    locations: 106380,
+    locations: 104707,
     category: "Group of countries",
     section: "Mediterranean countries",
     continent: "Europe",
@@ -61,42 +61,12 @@ export const groupMaps = [
 
   {
     name: "A Balanced Hungary/Romania",
-    locations: 99980,
+    locations: 44144,
     category: "Two countries",
     section: "Hungary, Romania",
     continent: "Europe",
     country: "",
     url: "https://www.geoguessr.com/maps/6a602d3ff5645f2a7129a288"
-  },
-
-  {
-    name: "A Balanced Norway, Sweden and Finland",
-    locations: 99980,
-    category: "Nordic countries",
-    section: "Norway, Sweden & Finland",
-    continent: "Europe",
-    country: "",
-    url: "https://www.geoguessr.com/maps/663d475f0e27ae974fc1b820"
-  },
-
-  {
-    name: "A Combined NZ and Australia",
-    locations: 50000,
-    category: "Oceania countries",
-    section: "Australia & New Zealand",
-    continent: "Australia & Oceania",
-    country: "",
-    url: "https://www.geoguessr.com/maps/663d475f0e27ae974fc1b820"
-  },
-
-  {
-    name: "Senegal , Ghana , Nigeria (Mix-up ,Gen 4)",
-    locations: 67262,
-    category: "Three countries",
-    section: "Senegal , Ghana & Nigeria",
-    continent: "Africa",
-    country: "",
-    url: "https://www.geoguessr.com/maps/6a2cebdf1e39ffecc3a1ec2e"
   },
 
 
