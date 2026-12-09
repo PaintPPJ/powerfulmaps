@@ -40,4 +40,56 @@ export const colombiaMaps = [
     country: "Colombia",
     url: "https://www.geoguessr.com/maps/661545cec64f4e97b5e63e04"
   },
+
+  {
+    name: "An Extensive Antioquia (Colombia)",
+    locations: 91955,
+    category: "Subdivision lv.1",
+    section: "Department",  
+    continent: "South America",
+    country: "Colombia",
+    url: "https://www.geoguessr.com/maps/6916488f5f584d182fdfc052"
+  },
+
+  {
+    name: "An Extensive Bolivar (Colombia)",
+    locations: 23189,
+    category: "Subdivision lv.1",
+    section: "Department",  
+    continent: "South America",
+    country: "Colombia",
+    url: "https://www.geoguessr.com/maps/69160c0f9f4bb89317e1aaaa"
+  },
+
+  {
+    name: "An Extensive Boyaca (Colombia)",
+    locations: 23189,
+    category: "Subdivision lv.1",
+    section: "Department",  
+    continent: "South America",
+    country: "Colombia",
+    url: "https://www.geoguessr.com/maps/69170b82715490fa5dcb679b"
+  },
+
+  {
+    name: "An Extensive Boyaca (Colombia)",
+    locations: 73984,
+    category: "Subdivision lv.1",
+    section: "Department",  
+    continent: "South America",
+    country: "Colombia",
+    url: "https://www.geoguessr.com/maps/69170b82715490fa5dcb679b"
+  },
+
+  {
+    name: "An Extensive Caldas (Colombia)",
+    locations: 43098,
+    category: "Subdivision lv.1",
+    section: "Department",  
+    continent: "South America",
+    country: "Colombia",
+    url: "https://www.geoguessr.com/maps/6b18d02f9210ba27ebcc244a"
+  },
+
+
 ];

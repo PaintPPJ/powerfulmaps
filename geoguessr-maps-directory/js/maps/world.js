@@ -78,6 +78,16 @@ export const worldMaps = [
   },
 
   {
+    name: "An Arbitrary Rural Intersectionguessr",
+    locations: 107814,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/6b154a4eef10d2e1695ed858"
+  },
+
+
+  {
     name: "A Stochastic Populated World",
     locations: 129603,
     category: "World",
