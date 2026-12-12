@@ -86,4 +86,28 @@ export const argentinaMaps = [
     url: "https://www.geoguessr.com/maps/6adbd1af5935729b69a79559"
   },
 
+  {
+
+    name: "AI Gen - Jujuy Province (Argentina)",
+    locations: 38341,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "South America",
+    country: "Argentina",
+    url: "https://www.geoguessr.com/maps/68ebcaf97d09d86edb9e0bd4"
+  },
+
+  {
+
+    name: "AI Gen - Santiago del Estero (Argentina)",
+    locations: 37668,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "South America",
+    country: "Argentina",
+    url: "https://www.geoguessr.com/maps/68cee9134722be2064f2ba9e"
+  },
+
+
+
 ];
