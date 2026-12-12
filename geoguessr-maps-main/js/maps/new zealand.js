@@ -25,6 +25,16 @@ export const newzealandMaps = [
   },
 
 
+  {
+    name: "An Extensive Northland Region (New Zealand)",
+    locations: 59250,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68d651989c38c66edcc10d32"
+  },
+
 
 
 ];
