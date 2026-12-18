@@ -25,6 +25,17 @@ export const worldMaps = [
   },
 
   {
+    name: "NMPZbalr",
+    locations: 108897,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/6b20ecb37e289d02efbeefeb"
+  },
+
+  
+
+  {
     name: "A Gabriel World",
     locations: 108594,
     category: "World",
