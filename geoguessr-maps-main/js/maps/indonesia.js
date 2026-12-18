@@ -103,6 +103,16 @@ export const indonesiaMaps = [
   },
 
   {
+    name: "An Extensive Bangka Island",
+    locations: 75907,
+    category: "Island name",
+    section: "Island",
+    continent: "Asia",
+    country: "Indonesia",
+    url: "https://www.geoguessr.com/maps/6b2543ba536ed2bec31d4207"
+  },
+
+  {
     name: "AI Gen - Java Island",
     locations: 80709,
     category: "Island name",
