@@ -67,6 +67,17 @@ export const unitedkingdomMaps = [
     url: "https://www.geoguessr.com/maps/640e414d33089cc5d0eb100d"
   },
 
+
+  {
+    name: "AI Generated Scotland (Update)",
+    locations: 99362,
+    category: "Country",
+    section: "Constituent Country",
+    continent: "Europe",
+    country: "United Kingdom",
+    url: "https://www.geoguessr.com/maps/6a85734cdf452f71b2c9626f"
+  },
+
   {
     name: "A Coastal UK",
     locations: 10413,
@@ -75,6 +86,9 @@ export const unitedkingdomMaps = [
     country: "United Kingdom",
     url: "https://www.geoguessr.com/maps/6599e1e6a537431b5ad74fc1"
   },
+
+
+
 
   
 ];
