@@ -9,6 +9,9 @@ import { japanMaps } from "./maps/japan.js";
 import { colombiaMaps } from "./maps/colombia.js";
 import { kazakhstanMaps } from "./maps/kazakhstan.js";
 import { ghanaMaps } from "./maps/ghana.js";
+import { germanyMaps } from "./maps/germany.js";
+
+
 
 import { hungaryMaps } from "./maps/hungary.js";
 import { indonesiaMaps } from "./maps/indonesia.js";
@@ -27,6 +30,8 @@ import { newzealandMaps } from "./maps/new zealand.js";
 import { rwandaMaps } from "./maps/rwanda.js";
 import { russiaMaps } from "./maps/russia.js";
 import { serbiaMaps } from "./maps/serbia.js";
+
+import { swedenMaps } from "./maps/sweden.js";
 import { southafricaMaps } from "./maps/south africa.js";
 import { turkeyMaps } from "./maps/turkey.js";
 import { panamaMaps } from "./maps/panama.js";
@@ -65,6 +70,8 @@ export const maps = [
 
   ...isleofmanMaps,
   ...ghanaMaps,
+
+  ...germanyMaps,
   ...australiaMaps,
   ...panamaMaps,
 
@@ -76,6 +83,7 @@ export const maps = [
   ...rwandaMaps,
   ...russiaMaps,
   ...turkeyMaps,
+  ...swedenMaps,
   ...serbiaMaps,
   ...mexicoMaps,
   ...southafricaMaps,
