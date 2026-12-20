@@ -99,6 +99,7 @@ export const unitedkingdomMaps = [
   },
 
 
+
   {
     name: "A Coastal UK",
     locations: 10413,

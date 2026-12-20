@@ -12,6 +12,8 @@ import { ghanaMaps } from "./maps/ghana.js";
 import { indonesiaMaps } from "./maps/indonesia.js";
 import { indiaMaps } from "./maps/india.js";
 
+import { irelandMaps } from "./maps/ireland.js";
+
 import { isleofmanMaps } from "./maps/isle of man.js";
 import { australiaMaps } from "./maps/australia.js";
 
@@ -55,6 +57,7 @@ export const maps = [
   ...kazakhstanMaps,
   ...indonesiaMaps,
   ...indiaMaps,
+  ...irelandMaps,
 
   ...isleofmanMaps,
   ...ghanaMaps,
