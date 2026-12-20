@@ -9,6 +9,8 @@ import { japanMaps } from "./maps/japan.js";
 import { colombiaMaps } from "./maps/colombia.js";
 import { kazakhstanMaps } from "./maps/kazakhstan.js";
 import { ghanaMaps } from "./maps/ghana.js";
+
+import { hungaryMaps } from "./maps/hungary.js";
 import { indonesiaMaps } from "./maps/indonesia.js";
 import { indiaMaps } from "./maps/india.js";
 
@@ -55,6 +57,8 @@ export const maps = [
   ...worldMaps,
   ...colombiaMaps,
   ...kazakhstanMaps,
+
+  ...hungaryMaps,
   ...indonesiaMaps,
   ...indiaMaps,
   ...irelandMaps,

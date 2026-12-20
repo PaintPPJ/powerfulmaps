@@ -1,5 +1,5 @@
 export const austriaMaps = [
-    {
+  {
     name: "GeoTime Austria",
     locations: 104492,
     category: "Country",
