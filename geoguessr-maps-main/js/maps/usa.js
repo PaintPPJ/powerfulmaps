@@ -158,64 +158,126 @@ export const usaMaps = [
   },
 
   {
-  name: "715 - Wiscousin area code zone (USA)",
-  locations: 20000,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/694f839c640193df91926743"
+    name: "715 - Wiscousin area code zone (USA)",
+    locations: 20000,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/694f839c640193df91926743"
   },
 
   {
-  name: "863 south-central Florida area code zone (USA)",
-  locations: 31967,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/697266f0524babb6cf5be2b6"
+    name: "863 south-central Florida area code zone (USA)",
+    locations: 31967,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/697266f0524babb6cf5be2b6"
   },
 
   {
-  name: " 706 / 762 Georgia area code zone (USA)",
-  locations: 28175,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/69e872a0a13f22f26f7abd2c"
+    name: " 706 / 762 Georgia area code zone (USA)",
+    locations: 28175,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69e872a0a13f22f26f7abd2c"
   },
 
   {
-  name: "208 , 986 the entire Idaho area code zone (USA)",
-  locations: 96927,
-  category: "Area code zone",
-  section: "",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/69ff92079876c731599e43b9"
+    name: "208 , 986 the entire Idaho area code zone (USA)",
+    locations: 96927,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69ff92079876c731599e43b9"
+  },
+
+  {
+    name: "661 - California area code zone (USA)",
+    locations: 58001,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69504832ab63913ac04ee82b"
+  },
+
+  {
+    name: "442,760 California area code zone (USA)",
+    locations: 104977,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6b052033497c29e562cb3468"
   },
 
 
   {
-  name: "Alaska Gen 4",
-  locations: 24040,
-  category: "Subdivision lv.1",
-  section: "State",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/6acbbdea7f3a741f5127e296"
+    name: "350, 209 California area code zone (USA)",
+    locations: 97380,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6b0ea696e15d18b0cd079591"
   },
 
   {
-  name: "All USA Area Codes",
-  locations: 24040,
-  category: "Country",
-  section: "Meta Practice",
-  continent: "North America",
-  country: "United States of America",
-  url: "https://www.geoguessr.com/maps/67e82e632856456e886c2e6e"
+    name: "925 - California area code zone (USA)",
+    locations: 30840,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69504bab5b3e4605afb03904"
+  },
+
+  {
+    name: "619 - California area code zone (USA)",
+    locations: 24935,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/69ea09e48a282c1473f4ffa5"
+  },
+
+  {
+    name: "707/369 California area code zone (USA)",
+    locations: 35042,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6acc014131527f4857e8fda8"
+  },
+
+
+
+  {
+    name: "Alaska Gen 4",
+    locations: 24040,
+    category: "Subdivision lv.1",
+    section: "State",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6acbbdea7f3a741f5127e296"
+  },
+
+  {
+    name: "All USA Area Codes",
+    locations: 24040,
+    category: "Country",
+    section: "Meta Practice",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/67e82e632856456e886c2e6e"
   },
 
 
