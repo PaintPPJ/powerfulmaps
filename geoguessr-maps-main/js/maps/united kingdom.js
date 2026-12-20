@@ -67,6 +67,16 @@ export const unitedkingdomMaps = [
     url: "https://www.geoguessr.com/maps/640e414d33089cc5d0eb100d"
   },
 
+  {
+    name: "AI Generated Wales (Update)",
+    locations: 98658,
+    category: "Country",
+    section: "Constituent Country",
+    continent: "Europe",
+    country: "United Kingdom",
+    url: "https://www.geoguessr.com/maps/6a85eac51314c768abcfced1"
+  },
+
 
   {
     name: "AI Generated Scotland (Update)",
@@ -77,6 +87,17 @@ export const unitedkingdomMaps = [
     country: "United Kingdom",
     url: "https://www.geoguessr.com/maps/6a85734cdf452f71b2c9626f"
   },
+
+  {
+    name: "AI Generated Northern Ireland (Updated)",
+    locations: 98571,
+    category: "Country",
+    section: "Constituent Country",
+    continent: "Europe",
+    country: "United Kingdom",
+    url: "https://www.geoguessr.com/maps/6a85ecd93b0aa70ae41977bf"
+  },
+
 
   {
     name: "A Coastal UK",
