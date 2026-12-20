@@ -28,6 +28,15 @@ export const swedenMaps = [
   },
 
   {
+    name: "AI Gen - Sweden (Updated)",
+    locations: 102565,
+    category: "Country",
+    continent: "Europe",
+    country: "Sweden",
+    url: "https://www.geoguessr.com/maps/67100341e2238308641a4324"
+  },
+
+  {
     name: "An Informed Sweden",
     locations: 19847,
     category: "Country",
