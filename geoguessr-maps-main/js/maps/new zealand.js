@@ -75,4 +75,25 @@ export const newzealandMaps = [
     url: "https://www.geoguessr.com/maps/685699d3730456412716c850"
   },
 
+  {
+    name: "An Extensive Manawatū-Whanganui (New Zealand)",
+    locations: 60021,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6b29913fa144905df6f2d182"
+  },
+
+  {
+    name: "An Extensive Hawke's Bay (New Zealand)",
+    locations: 31746,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6b29a25a4c198e8806a92f94"
+  },
+
+
 ];
