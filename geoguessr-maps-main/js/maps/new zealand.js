@@ -55,4 +55,14 @@ export const newzealandMaps = [
     url: "https://www.geoguessr.com/maps/68d69dc0d421b53699beaa7a"
   },
 
+  {
+    name: "An Extensive Gisborne District (New Zealand)",
+    locations: 15585,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68532567c531f42b4ee537bb"
+  },
+
 ];
