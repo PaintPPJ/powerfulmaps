@@ -95,5 +95,15 @@ export const newzealandMaps = [
     url: "https://www.geoguessr.com/maps/6b29a25a4c198e8806a92f94"
   },
 
+  {
+    name: "An Extensive Wellington (New Zealand)",
+    locations: 40982,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6b29a82adb67bdf2170b4660"
+  },
+
 
 ];
