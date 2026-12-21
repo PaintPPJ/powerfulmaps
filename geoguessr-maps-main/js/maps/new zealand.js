@@ -46,7 +46,7 @@ export const newzealandMaps = [
   },
 
   {
-    name: "An Extensive Bay of Plenty Region (New Zealand))",
+    name: "An Extensive Bay of Plenty Region (New Zealand)",
     locations: 38202,
     category: "Subdivision lv.1",
     section: "Region",
