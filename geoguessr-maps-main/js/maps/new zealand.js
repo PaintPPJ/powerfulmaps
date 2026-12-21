@@ -65,4 +65,14 @@ export const newzealandMaps = [
     url: "https://www.geoguessr.com/maps/68532567c531f42b4ee537bb"
   },
 
+  {
+    name: "An Extensive Taranaki Region (New Zealand)",
+    locations: 25529,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/685699d3730456412716c850"
+  },
+
 ];
