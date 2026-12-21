@@ -198,6 +198,16 @@ export const usaMaps = [
   },
 
   {
+    name: "801/385 area Utah code zone (USA)",
+    locations: 80231,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6b286bd3da186cb35ef8b91d"
+  },
+
+  {
     name: "661 - California area code zone (USA)",
     locations: 58001,
     category: "Area code zone",
@@ -256,6 +266,16 @@ export const usaMaps = [
     continent: "North America",
     country: "United States of America",
     url: "https://www.geoguessr.com/maps/6acc014131527f4857e8fda8"
+  },
+
+  {
+    name: "858 California area code zone (USA)",
+    locations: 20276,
+    category: "Area code zone",
+    section: "",
+    continent: "North America",
+    country: "United States of America",
+    url: "https://www.geoguessr.com/maps/6b2863068043ff6c676afc92"
   },
 
 
