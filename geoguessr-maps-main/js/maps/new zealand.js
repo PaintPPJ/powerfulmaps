@@ -35,6 +35,24 @@ export const newzealandMaps = [
     url: "https://www.geoguessr.com/maps/68d651989c38c66edcc10d32"
   },
 
+  {
+    name: "An Extensive Waikato Region (New Zealand)",
+    locations: 87522,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68d662f5752d0f4c70c20726"
+  },
 
+  {
+    name: "An Extensive Bay of Plenty Region (New Zealand))",
+    locations: 38202,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68d69dc0d421b53699beaa7a"
+  },
 
 ];
