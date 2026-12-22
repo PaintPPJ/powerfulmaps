@@ -176,7 +176,7 @@ function renderMaps(data) {
     icon.className = map.isExternalCreator
       ? "map-icon external-map-icon"
       : "map-icon";
-    icon.textContent = "🌍";
+    icon.textContent = "🌐";
 
     const link = document.createElement("a");
     link.textContent = map.name;

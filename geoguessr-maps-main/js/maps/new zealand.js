@@ -105,5 +105,15 @@ export const newzealandMaps = [
     url: "https://www.geoguessr.com/maps/6b29a82adb67bdf2170b4660"
   },
 
+  {
+    name: "An Extensive Tasman Region (New Zealand)",
+    locations: 19862,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68d6f490a36b8f2f3ce3a55c"
+  },
+
 
 ];
