@@ -24,6 +24,7 @@ body {
   height: 68px;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   padding: 0 32px;
   background: #111419;
   border-bottom: 1px solid var(--line);
@@ -266,19 +267,7 @@ tbody td { height: 54px; }
   color: #f5f6f8;
   font-weight: 500;
 }
-.map-icon {
-  flex: 0 0 31px;
-  width: 31px;
-  height: 30px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--green);
-  border: 1px solid #FFD09E;
-  background: var(--green-soft);
-  border-radius: 5px;
-  font-size: 16px;
-}
+
 .numeric {
   text-align: right;
   font-family: "Roboto Mono", monospace;
@@ -359,6 +348,9 @@ tfoot td:first-child { font-family: "Roboto Mono", monospace; }
 /* Mobile responsive filters */
 @media (max-width: 600px) {
   .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     height: 60px;
     padding: 0 18px;
   }
