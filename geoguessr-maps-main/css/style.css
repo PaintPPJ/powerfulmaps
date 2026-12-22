@@ -307,11 +307,12 @@ tfoot td:first-child { font-family: "Roboto Mono", monospace; }
 
 /* สีเมื่อเอาเมาส์ชี้ */
 .map-link:hover {
-  color: #ffffff;
+  color:
+#36F2FF;
 }
 
 .map-link.special-map-link:hover {
-  color: #FFEE00;
+  color: #FF47DC;
 }
 
 
