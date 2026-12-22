@@ -178,6 +178,10 @@ function renderMaps(data) {
       : "map-icon";
     icon.textContent = "🌐";
 
+
+
+    
+
     const link = document.createElement("a");
     link.textContent = map.name;
     link.href = map.url || "#";
