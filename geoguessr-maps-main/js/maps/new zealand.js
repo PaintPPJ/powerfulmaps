@@ -106,6 +106,16 @@ export const newzealandMaps = [
   },
 
   {
+    name: "An Extensive Canterbury Region (New Zealand)",
+    locations: 74066,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68d6f1310f4f56a23f24a0e6"
+  },
+
+  {
     name: "An Extensive Tasman Region (New Zealand)",
     locations: 19862,
     category: "Subdivision lv.1",
@@ -114,6 +124,58 @@ export const newzealandMaps = [
     country: "New Zealand",
     url: "https://www.geoguessr.com/maps/68d6f490a36b8f2f3ce3a55c"
   },
+
+  {
+    name: "An Extensive Nelson Region (New Zealand)",
+    locations: 7894,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6b2a85f4341fad14a71dd929"
+  },
+
+  {
+    name: "An Extensive Marlborough (New Zealand)",
+    locations: 15286,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68d6f7839c38c66edcc5a7c8"
+  },
+
+  {
+    name: "An Extensive West Coast (New Zealand)",
+    locations: 25132,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6b2a7031c8334e746bb9f86f"
+  },
+
+  {
+    name: "An Extensive Otago (New Zealand)",
+    locations: 45042,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6b2a95ec7905b9b9411aa410"
+  },
+
+
+  {
+    name: "An Extensive Southland Region (New Zealand)",
+    locations: 28159,
+    category: "Subdivision lv.1",
+    section: "Region",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6b2a64e44a2ea0fb6feba1ac"
+  },
+
 
 
 ];
