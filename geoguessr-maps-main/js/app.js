@@ -403,3 +403,24 @@ if (Array.isArray(maps)) {
 } else {
   console.error("ไม่พบตัวแปร maps จาก js/map.js");
 }
+
+
+const resetFiltersBtn = document.getElementById("resetFiltersBtn");
+
+function resetFilters() {
+  searchInput.value = "";
+
+  // รองรับทั้งกรณีที่ option "Any" ใช้ value="Any", value="0" หรือ value=""
+  const hasAnyMin = [...minLocations.options].some((opt) => opt.value === "Any");
+  minLocations.value = hasAnyMin ? "Any" : "0";
+
+  categoryFilter.value = "Any";
+  if (sectionFilter) sectionFilter.value = "Any";
+  continentFilter.value = "Any";
+  countryFilter.value = "Any";
+
+  updateDependentFilters();
+  filterMaps();
+}
+
+resetFiltersBtn?.addEventListener("click", resetFilters);
