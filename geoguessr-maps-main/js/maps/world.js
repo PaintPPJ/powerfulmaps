@@ -7,6 +7,16 @@ export const worldMaps = [
     country: "",
     url: "https://www.geoguessr.com/maps/69ec971cef62f1c56c7acac3"
   },
+
+  {
+    name: "An Instinctive World",
+    locations: 100292,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/698f34242e5a79172bd75a4d"
+  },
+
   {
     name: "A bagaboiebailey World",
     locations: 109952,
@@ -265,7 +275,7 @@ export const worldMaps = [
   },
   {
     name: "BetterUs World",
-    locations: 82549,
+    locations: 104680,
     category: "World",
     continent: "",
     country: "",
