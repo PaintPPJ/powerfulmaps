@@ -437,3 +437,14 @@ tfoot td:first-child { font-family: "Roboto Mono", monospace; }
     overflow-wrap: anywhere;
   }
 }
+
+thead th[data-sort] {
+  user-select: none;
+  cursor: pointer;
+}
+
+thead th[data-sort] .sort-indicator {
+  margin-left: 6px;
+  font-size: 0.85em;
+  color: #22c55e;
+}
