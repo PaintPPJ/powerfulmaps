@@ -1,4 +1,23 @@
 export const newzealandMaps = [
+
+  {
+    name: "IntersectionGuessr - New Zealand",
+    locations: 26408,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/61489ff67b19390001c3ed7e"
+  },
+  
+  {
+    name: "Coupe de la Ligue - New Zealand",
+    locations: 9614,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/66168171ab257b1970747cc6"
+  },
+
   {
     name: "A Balanced New Zealand",
     locations: 330234,
