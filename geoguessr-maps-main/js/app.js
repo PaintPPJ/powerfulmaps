@@ -100,7 +100,7 @@ function populateFilterOptions() {
     "Two countries",
     "Subdivision lv.1",
     "Area code zone",
-    "High-Volume Map Creator"
+    "High-Volume Map-maker"
   ];
 
   const availableCategories = new Set(
@@ -342,7 +342,7 @@ function filterMaps() {
   });
 
   const isHighVolume = (map) =>
-    (map.category || "").trim() === "High-Volume Map Creator";
+    (map.category || "").trim() === "High-Volume Map-maker";
 
   if (sortKey) {
     filteredMaps.sort((a, b) => {
