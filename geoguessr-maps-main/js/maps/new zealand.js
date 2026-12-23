@@ -43,6 +43,69 @@ export const newzealandMaps = [
     url: "https://www.geoguessr.com/maps/6618ca22b112fa05ab04e0a3"
   },
 
+  {
+    name: "A Terminus New Zealand",
+    locations: 2641,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/6618ca22b112fa05ab04e0a3"
+  },
+
+  {
+    name: "Fire Stations of New Zealand",
+    locations: 560,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/635133d2dc60343db35b89e5"
+  },
+
+  {
+    name: "Police Stations of New Zealand",
+    locations: 265,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/67c549406818f525bd3861e4"
+  },
+
+  {
+    name: "Ambulance Stations of New Zealand",
+    locations: 205,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/67f385779004d7357e1ebc4d"
+  },
+
+  {
+    name: "Noel Leeming's of New Zealand",
+    locations: 66,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/67adb3764a7e5df2d6861040"
+  },
+
+  {
+    name: "Te Wānanga o Aotearoa Campuses",
+    locations: 29,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/69c67358d454feb6a3f5311c"
+  },
+
+   {
+    name: "A memorable New Zealand",
+    locations: 458,
+    category: "Country",
+    continent: "Australia & Oceania",
+    country: "New Zealand",
+    url: "https://www.geoguessr.com/maps/68ab44f4066c0a9a0d5efd86"
+  },
+
 
   {
     name: "An Extensive Northland Region (New Zealand)",
