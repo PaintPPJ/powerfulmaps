@@ -43,6 +43,8 @@ export const worldMaps = [
     url: "https://www.geoguessr.com/maps/6b20ecb37e289d02efbeefeb"
   },
 
+
+
   
 
   {
@@ -70,6 +72,55 @@ export const worldMaps = [
     country: "",
     url: "https://www.geoguessr.com/maps/675ea0ed056b483afcee240c"
   },
+
+  {
+    name: "A Competitive World",
+    locations: 108926,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/668ea3252973190af74233b5"
+  },
+
+  {
+    name: "A Pro World",
+    locations: 110799,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/6620b311f64a7b842b2ca83a"
+  },
+
+  {
+    name: "A Rainbolt World",
+    locations: 110245,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/65c86935d327035509fd616f"
+  },
+
+
+  {
+    name: "An Arbitrary World",
+    locations: 110067,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/6089bfcff6a0770001f645dd"
+  },
+
+  {
+    name: "An Arbitrary Rural World",
+    locations: 110067,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/643dbc7ccc47d3a344307998"
+  },
+
+
+
 
   {
     name: "A M WL World",
@@ -280,6 +331,15 @@ export const worldMaps = [
     continent: "",
     country: "",
     url: "https://www.geoguessr.com/maps/6a1720677a4206a328e0124b"
+  },
+
+  {
+    name: "A Gari World",
+    locations: 3604,
+    category: "World",
+    continent: "",
+    country: "",
+    url: "https://www.geoguessr.com/maps/67db88e0ef7552043dbcb9a2"
   },
   {
     name: "Geoguessr Friday",
