@@ -59,17 +59,17 @@ export const vietnamMaps = [
 
   {
     name: "An Extensive Cao Bang Province / (Cao Bằng)",
-    locations: 20435,
+    locations: 11756,
     category: "Subdivision lv.1",
     section: "Province",
     continent: "Asia",
     country: "Vietnam",
-    url: "https://www.geoguessr.com/maps/6a9fff42ee6fdce87d4ec3af"
+    url: "https://www.geoguessr.com/maps/6b2eb258d508c5329a2aca1f"
   },
 
   {
     name: "An Extensive Haiphong / (Hải Phòng)",
-    locations: 20435,
+    locations: 63139,
     category: "Subdivision lv.1",
     section: "Province",
     continent: "Asia",
