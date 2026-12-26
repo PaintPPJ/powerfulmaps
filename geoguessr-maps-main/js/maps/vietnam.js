@@ -95,6 +95,16 @@ export const vietnamMaps = [
     url: "https://www.geoguessr.com/maps/6a9fff42ee6fdce87d4ec3af"
   },
 
+  {
+    name: "An Extensive Thanh Hoa Province / (Thanh Hóa)",
+    locations: 68056,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Vietnam",
+    url: "https://www.geoguessr.com/maps/6b2fafd7af0b23425aff595b"
+  },
+
 
   
 ];
