@@ -45,6 +45,8 @@ import { portugalMaps } from "./maps/portugal.js";
 import { mexicoMaps } from "./maps/mexico.js";
 import { usaMaps } from "./maps/usa.js";
 import { unitedkingdomMaps } from "./maps/united kingdom.js";
+
+import { vietnamMaps } from "./maps/vietnam.js";
 import { special_person } from "./maps/special_person.js";
 import { groupMaps } from "./maps/group.js";
 
@@ -90,6 +92,8 @@ export const maps = [
   ...paraguayMaps,
   ...usaMaps,
   ...unitedkingdomMaps,
+
+  ...vietnamMaps,
   ...special_person,
   ...groupMaps
   

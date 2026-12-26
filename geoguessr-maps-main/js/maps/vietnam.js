@@ -67,6 +67,16 @@ export const vietnamMaps = [
     url: "https://www.geoguessr.com/maps/6a9fff42ee6fdce87d4ec3af"
   },
 
+  {
+    name: "An Extensive Haiphong / (Hải Phòng)",
+    locations: 20435,
+    category: "Subdivision lv.1",
+    section: "Province",
+    continent: "Asia",
+    country: "Vietnam",
+    url: "https://www.geoguessr.com/maps/6a9fff42ee6fdce87d4ec3af"
+  },
+
 
   
 ];
