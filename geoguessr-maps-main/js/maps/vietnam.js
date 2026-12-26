@@ -19,12 +19,39 @@ export const vietnamMaps = [
   },
 
   {
-    name: "AI Gen - Vietnam (By SkiDY)",
-    locations: 110330,
+    name: "A Balanced Vietnam",
+    locations: 107763,
     category: "Country",
     continent: "Asia",
     country: "Vietnam",
-    url: "https://www.geoguessr.com/maps/685f2c31b8336eeacae95d6c"
+    url: "https://www.geoguessr.com/maps/685f296859482938d5b066f0"
+  },
+
+  {
+    name: "An Informed Vietnam",
+    locations: 19905,
+    category: "Country",
+    continent: "Asia",
+    country: "Vietnam",
+    url: "https://www.geoguessr.com/maps/686cc58d6b73fa7d6d2c9a46"
+  },
+
+  {
+    name: "Supersonic Vietnam",
+    locations: 40102,
+    category: "Country",
+    continent: "Asia",
+    country: "Vietnam",
+    url: "https://www.geoguessr.com/maps/686d0328f52dd66a74984d12"
+  },
+
+  {
+    name: "An Arbitrary Rural Vietnam (AARVN)",
+    locations: 27124,
+    category: "Country",
+    continent: "Asia",
+    country: "Vietnam",
+    url: "https://www.geoguessr.com/maps/686c94c8711bbdb1ecd022a7"
   },
 
 
