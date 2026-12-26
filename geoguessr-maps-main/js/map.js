@@ -24,6 +24,7 @@ import { australiaMaps } from "./maps/australia.js";
 
 import { kenyaMaps } from "./maps/kenya.js";
 
+import { malaysiaMaps } from "./maps/malaysia.js";
 import { namibiaMaps } from "./maps/namibia.js";
 import { newzealandMaps } from "./maps/new zealand.js";
 
@@ -78,6 +79,8 @@ export const maps = [
   ...panamaMaps,
 
   ...kenyaMaps,
+
+  ...malaysiaMaps,
   ...namibiaMaps,
   ...newzealandMaps,
   ...philippinesMaps,
