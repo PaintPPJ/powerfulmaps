@@ -69,6 +69,16 @@ export const groupMaps = [
     url: "https://www.geoguessr.com/maps/6a602d3ff5645f2a7129a288"
   },
 
+  {
+    name: "A Balanced Black Sea",
+    locations: 8296,
+    category: "Group of countries",
+    section: "Black Sea countries",
+    continent: "Europe/Asia",
+    country: "",
+    url: "https://www.geoguessr.com/maps/6aea417d8f6097f768049f6b"
+  },
+
 
 
 ];

@@ -109,7 +109,7 @@ export const newzealandMaps = [
 
   {
     name: "An Extensive Northland Region (New Zealand)",
-    locations: 59250,
+    locations: 62464,
     category: "Subdivision lv.1",
     section: "Region",
     continent: "Australia & Oceania",
@@ -139,7 +139,7 @@ export const newzealandMaps = [
 
   {
     name: "An Extensive Gisborne District (New Zealand)",
-    locations: 15585,
+    locations: 17778,
     category: "Subdivision lv.1",
     section: "Region",
     continent: "Australia & Oceania",
