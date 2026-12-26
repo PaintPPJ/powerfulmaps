@@ -30,7 +30,7 @@ export const malaysiaMaps = [
 
     {
         name: "West - East Malaysia 50:50",
-        locations: 102000,
+        locations: 100290,
         category: "Country",
         continent: "Asia",
         country: "Malaysia",
@@ -59,7 +59,7 @@ export const malaysiaMaps = [
 
     {
         name: "An Extensive Kelantan (Malaysia)",
-        locations: 17777,
+        locations: 72994,
         category: "Subdivision lv.1",
         section: "State",
         continent: "Asia",
