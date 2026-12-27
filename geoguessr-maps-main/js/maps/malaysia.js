@@ -38,6 +38,16 @@ export const malaysiaMaps = [
     },
 
     {
+        name: "An Extensive Perlis (Malaysia)",
+        locations: 18341,
+        category: "Subdivision lv.1",
+        section: "State",
+        continent: "Asia",
+        country: "Malaysia",
+        url: "https://www.geoguessr.com/maps/68dd5b28a60a99020be5fb2c"
+    },
+
+    {
         name: "An Extensive Johor (Malaysia)",
         locations: 80813,
         category: "Subdivision lv.1",
@@ -45,6 +55,17 @@ export const malaysiaMaps = [
         continent: "Asia",
         country: "Malaysia",
         url: "https://www.geoguessr.com/maps/68dd91afd5008e84f036a33e"
+    },
+
+
+    {
+        name: "An Extensive Penang (Malaysia)",
+        locations: 40335,
+        category: "Subdivision lv.1",
+        section: "State",
+        continent: "Asia",
+        country: "Malaysia",
+        url: "https://www.geoguessr.com/maps/68dd6335a60a99020be62779"
     },
 
     {
