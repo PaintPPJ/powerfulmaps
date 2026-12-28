@@ -57,7 +57,7 @@ import { vietnamMaps } from "./maps/vietnam.js";
 import { special_person } from "./maps/special_person.js";
 import { groupMaps } from "./maps/group.js";
 
-import { province_ThailandMaps } from "./maps/province_Thailand.js";
+import { provinceThailandMaps } from "./maps/province_thailand.js";
 
 
 
@@ -114,8 +114,6 @@ export const maps = [
   ...vietnamMaps,
   ...special_person,
   ...groupMaps,
-
   
-  ...province_ThailandMaps
-  
+  ...provinceThailandMaps
 ];

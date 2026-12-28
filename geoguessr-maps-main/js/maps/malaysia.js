@@ -124,7 +124,7 @@ export const malaysiaMaps = [
 
     {
         name: "An Extensive Sabah (Malaysia)",
-        locations: 62731,
+        locations: 77865,
         category: "Subdivision lv.1",
         section: "State",
         continent: "Asia",
