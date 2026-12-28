@@ -24,6 +24,8 @@ import { australiaMaps } from "./maps/australia.js";
 
 import { kenyaMaps } from "./maps/kenya.js";
 
+import { omanMaps } from "./maps/oman.js";
+
 import { malaysiaMaps } from "./maps/malaysia.js";
 import { namibiaMaps } from "./maps/namibia.js";
 import { newzealandMaps } from "./maps/new zealand.js";
@@ -47,9 +49,15 @@ import { mexicoMaps } from "./maps/mexico.js";
 import { usaMaps } from "./maps/usa.js";
 import { unitedkingdomMaps } from "./maps/united kingdom.js";
 
+import { uruguayMaps } from "./maps/uruguay.js";
+
+import { ukraineMaps } from "./maps/ukraine.js";
+
 import { vietnamMaps } from "./maps/vietnam.js";
 import { special_person } from "./maps/special_person.js";
 import { groupMaps } from "./maps/group.js";
+
+import { province_ThailandMaps } from "./maps/province_Thailand.js";
 
 
 
@@ -78,7 +86,11 @@ export const maps = [
   ...australiaMaps,
   ...panamaMaps,
 
+
+  ...omanMaps,
   ...kenyaMaps,
+
+
 
   ...malaysiaMaps,
   ...namibiaMaps,
@@ -94,11 +106,16 @@ export const maps = [
   ...southafricaMaps,
   ...paraguayMaps,
   ...usaMaps,
+
+  ...ukraineMaps,
   ...unitedkingdomMaps,
+  ...uruguayMaps,
 
   ...vietnamMaps,
   ...special_person,
-  ...groupMaps
+  ...groupMaps,
+
   
+  ...province_ThailandMaps
   
 ];
