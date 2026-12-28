@@ -37,6 +37,9 @@ export const malaysiaMaps = [
         url: "https://www.geoguessr.com/maps/6af09204904b766c66d78c38"
     },
 
+
+
+
     {
         name: "An Extensive Perlis (Malaysia)",
         locations: 18341,
@@ -45,6 +48,16 @@ export const malaysiaMaps = [
         continent: "Asia",
         country: "Malaysia",
         url: "https://www.geoguessr.com/maps/68dd5b28a60a99020be5fb2c"
+    },
+
+    {
+        name: "An Extensive Perak (Malaysia)",
+        locations: 80339,
+        category: "Subdivision lv.1",
+        section: "State",
+        continent: "Asia",
+        country: "Malaysia",
+        url: "https://www.geoguessr.com/maps/68dd7f620a3746a7f673719a"
     },
 
     {
@@ -87,6 +100,18 @@ export const malaysiaMaps = [
         country: "Malaysia",
         url: "https://www.geoguessr.com/maps/68dee4ff3e4fed0c8263fa0b"
     },
+
+
+    {
+        name: "An Extensive Melaka / Malacca (Malaysia)",
+        locations: 35229,
+        category: "Subdivision lv.1",
+        section: "State",
+        continent: "Asia",
+        country: "Malaysia",
+        url: "https://www.geoguessr.com/maps/68dd916870148320d119de67"
+    },
+
 
 
 
